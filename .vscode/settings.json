@@ -1,0 +1,35 @@
+{
+    // Disable Git decorations (red/green/blue markers in explorer & gutter)
+    "git.decorations.enabled": false,
+
+    // Make diff/gutter backgrounds transparent as an extra safeguard
+    "workbench.colorCustomizations": {
+        "editorGutter.addedBackground": "#00000000",
+        "editorGutter.modifiedBackground": "#00000000",
+        "editorGutter.deletedBackground": "#00000000",
+        "diffEditor.insertedTextBackground": "#00000000",
+        "diffEditor.removedTextBackground": "#00000000",
+
+        // Make editor diagnostics (errors/warnings/hints) visually transparent in this workspace
+        "editorError.foreground": "#00000000",
+        "editorWarning.foreground": "#00000000",
+        "editorInfo.foreground": "#00000000",
+        "editorHint.foreground": "#00000000",
+        "editorError.border": "#00000000",
+        "editorWarning.border": "#00000000",
+        "editorInfo.border": "#00000000",
+        "editorHint.border": "#00000000",
+        "editorOverviewRuler.errorForeground": "#00000000",
+        "editorOverviewRuler.warningForeground": "#00000000"
+    }
+    ,
+    // If GitLens is installed, turn off its visible features in the workspace so decorations disappear
+    "gitlens.currentLine.enabled": false,
+    "gitlens.hovers.enabled": false,
+    "gitlens.codeLens.enabled": false,
+    "gitlens.statusBar.enabled": false,
+    "gitlens.blame.line.enabled": false,
+    "gitlens.menus.enabled": false
+}
+
+
